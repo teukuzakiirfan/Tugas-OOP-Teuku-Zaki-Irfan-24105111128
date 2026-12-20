@@ -52,21 +52,3 @@ Cari komentar dengan nomor `[1]` sampai `[5]` di source code:
    ```
 
 5. Jendela aplikasi desktop akan terbuka. Gunakan menu di sidebar kiri untuk berpindah halaman.
-
-## Struktur folder
-
-```text
-Tugas-OOP-Sistem-Perpustakaan-GUI/
-├── main.py
-├── README.md
-└── screenshots/
-    └── README.txt
-```
-
-## Screenshot hasil program
-Jalankan aplikasi di komputer sendiri, lalu ambil screenshot jendela GUI yang benar-benar tampil. Simpan sebagai `screenshots/hasil-program.png` dan unggah bersama source code ke GitHub.
-
-> Screenshot belum disertakan karena harus diambil dari hasil aplikasi yang dijalankan di komputer pengguna.
-
-## Catatan
-Data buku dan riwayat transaksi disimpan sementara di memori selama aplikasi berjalan. Data akan kembali ke data awal saat aplikasi ditutup. Database belum digunakan karena fokus tugas ini adalah penerapan konsep OOP.
